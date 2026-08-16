@@ -85,5 +85,20 @@ Given the above [Aerial Autonomy Stacks](https://github.com/ROS-Aerial/aerial_ro
 
 _Table last updated on **May 25th, 2026 at 05:24:17 AM UTC**_
 
+## Language Guided & Semantic Autonomy
+
+* [LMPath](https://github.com/KumarRobotics/LMPath)
+
+## State Estimation & Sensor Fusion
+
+* [glider](https://github.com/KumarRobotics/glider)
+
+## Semantic Mapping & Spatial Intelligence
+
+* [spomp](https://github.com/KumarRobotics/spomp-system)
+
+## Heterogeneous & Air-Ground Autonomy
+
+* [lang-air-ground-teaming](https://github.com/KumarRobotics/lang-air-ground-teaming)
 
 --8<-- "docs/goatcounter.html"

@@ -20,6 +20,10 @@ ROS packages built atop SDKs from drone vendors to interface to their closed-sou
 4. DJI Tello driver [ROS1](https://github.com/anqixu/tello_driver), [ROS2 pre-Jazzy](https://github.com/clydemcqueen/tello_ros), [ROS2 Jazzy and Beyond](https://github.com/arjo129/tello_ros)
 5. [Parrot Mambo driver](https://github.com/TOTON95/ros_pyparrot)
 
+## Multi-Agent Communication & Networking
+
+1. [MOCHA](https://github.com/KumarRobotics/MOCHA)
+
 This page was last updated: *{{ git_revision_date_localized }}*
 
 --8<-- "docs/goatcounter.html"
